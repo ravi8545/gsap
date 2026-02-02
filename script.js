@@ -1,34 +1,22 @@
-// gsap.from("h1", {
-//     y:-20,
-//     duration:1,
-//     delay:1,
-// })
-
-var tl = gsap.timeline();
-
-tl.from("h1", {
-    y:-20,
-    opacity:0,
-    duration:1,
-    delay:0.5
+gsap.from("#page1 #box", {
+    scale:0,
+    rotate:360,
+    duration:2,
+    delay:1
 })
-tl.from("h2", {
-    y:-20,
-    opacity:0,
-    duration:1,
-    delay:0,
-    stagger:0.3
+
+
+gsap.from("#page2 #box", {
+    scale:0,
+    rotate:360,
+    duration:2,
+    delay:1,
+    scrollTrigger:{
+        trigger:"#page2 #box",
+        scroller:"body",
+        markers:true,
+        start:"top 60%",
+        end:"top 30%",
+        scrub:1
+    }
 })
-// gsap.from("h1", {
-//     y:-20,
-//     opacity:0,
-//     duration:1,
-//     delay:1
-// })
-// gsap.from("h2", {
-//     y:-20,
-//     opacity:0,
-//     duration:1,
-//     delay:2,
-//     stagger:0.3
-// })

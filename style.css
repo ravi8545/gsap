@@ -8,21 +8,41 @@ html,
 body {
   height: 100%;
   width: 100%;
-  background-color: #5e5702;
-  padding: 20px;
 }
-nav{
-    display:  flex;
-    justify-content: space-between;
-    align-items: center;
-    color: white;
 
-}
-nav .header{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
+
+#page1{
+  height: 100%;
+  width: 100%;
+  background-color: cornflowerblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
 }
 
+
+#page2{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(144, 157, 183);
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+#page3{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(224, 198, 28);
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+#box{
+  height: 300px;
+  width: 300px;
+  background-color: red;
+}
